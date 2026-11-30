@@ -4,10 +4,10 @@
 
 <p align="center">
 <a href="https://en.wikipedia.org/wiki/Prion" target="blank">
-  <img src="https://github.com/user-attachments/assets/3d522fe7-2bbc-424f-8e1b-db61961d90a5" alt="ok" width=199>
+  <img src="" alt="_" width=199>
 </a> 
 
-ㅤㅤㅤㅤbestie drew me🥰💕
+
 
  
 <p align="center">
