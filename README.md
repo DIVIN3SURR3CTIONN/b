@@ -16,7 +16,7 @@
 
 <p align="center">
 <a href="https://en.wikipedia.org/wiki/Prion" target="blank">
-  <img src="https://github.com/user-attachments/assets/6654e7bd-ae4e-4b18-b07d-6ba35f0fe912" alt="_" width=25>
+  <img src="https://github.com/user-attachments/assets/0c948ef0-a5b6-40a3-a4f6-d26279dac4d2" alt="_" width=25>
 </a> 
 
 
