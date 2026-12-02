@@ -7,17 +7,17 @@
 
 
 
+
 <p align="center">
 <a href="https://en.wikipedia.org/wiki/Prion" target="blank">
   <img src="https://github.com/user-attachments/assets/5da46dea-4ae3-476b-881b-da2450689d3d" alt="_" width=259>
 </a> 
  
-‎<p align="center">
+
+<p align="center">
 <a href="https://en.wikipedia.org/wiki/Prion" target="blank">
-<img src="https://github.com/user-attachments/assets/0c948ef0-a5b6-40a3-a4f6-d26279dac4d2" width="45%"><img src="https://github.com/user-attachments/assets/0c948ef0-a5b6-40a3-a4f6-d26279dac4d2" width="45%">
+  <img src="https://github.com/user-attachments/assets/6654e7bd-ae4e-4b18-b07d-6ba35f0fe912" alt="_" width=25>
 </a> 
-
-
 
 
 
