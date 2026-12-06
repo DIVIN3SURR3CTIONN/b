@@ -25,7 +25,7 @@
 <details>
 <summary>links <p align="center">
 <a href="https://en.wikipedia.org/wiki/Prion" target="blank">
-  <img src="https://github.com/user-attachments/assets/29ed3a2e-2d87-40e6-8d34-ec3e5ee41634" alt="_" width=59>
+  <img src="https://github.com/user-attachments/assets/29ed3a2e-2d87-40e6-8d34-ec3e5ee41634" alt="_" width=29>
 </a> </summary>
 
 wip
