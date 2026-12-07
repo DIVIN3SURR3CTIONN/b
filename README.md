@@ -22,7 +22,10 @@
 </a> 
  
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<sub>[STRAWPAGE](https://archiver.straw.page/)</small>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<sub>
+  <img src="./blank.png" width="15" height="15">
+  [STRAWPAGE](https://straw.page)
+</sub>
 
 
 <p align="center">
