@@ -4,7 +4,7 @@
   <img src="work" alt="wip" width=55>
 </a> 
  
-⠀⠀⠀⠀⠀  [STRAWPAGE](https://archiver.straw.page/)
+⠀⠀⠀⠀⠀
 
 
 <p align="center">
